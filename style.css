@@ -61,6 +61,11 @@ a {
        パーティクル
 -------------------- */
 
+body {
+  position: relative;
+  z-index: 0;
+}
+
 #canvas-container {
   position: fixed;
   inset: 0;
