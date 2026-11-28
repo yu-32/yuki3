@@ -4,12 +4,13 @@
 
 :root {
   --theme-color: #2ca346;
+  --main-text: #333;
+  --main-bg: #fff;
 }
-
 @media (prefers-color-scheme: dark) {
-  body {
-    background-color: #000;
-    color: #fff;
+  :root {
+    --main-text: #ddd;
+    --main-bg: #000;
   }
 }
 
