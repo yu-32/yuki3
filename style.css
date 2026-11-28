@@ -3,12 +3,12 @@
 -------------------- */
 
 :root {
-  --theme-color: #bac75a;
+  --theme-color: #2ca346;
 }
 
 @media (prefers-color-scheme: dark) {
   body {
-    background-color: #000;
+    background-color: ##171717;
     color: #fff;
   }
 }
