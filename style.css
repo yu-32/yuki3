@@ -38,6 +38,9 @@ h1, h2, h3 {
   border-bottom: dashed 0.1em var(--theme-color);
 }
 
+p, {
+        color: var(--main-text);
+}
 /* --------------------
         リンク
 -------------------- */
